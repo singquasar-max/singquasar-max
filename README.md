@@ -29,7 +29,7 @@
 
 ### 😏Philosophical stuffs✨
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
+### Quasar <br>
 ---
 
 
